@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## 26.12.14.1 - December 14, 2026
+
+### Changed
+
+- Updated the module version to `26.12.14.1`.
+- Refreshed the Microsoft Surface driver pack catalog.
+
 ## 26.11.26.1 - November 26, 2026
 
 ### Changed
